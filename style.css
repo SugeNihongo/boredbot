@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;700&display=swap');
+
+body {
+    text-align: center;
+    background-image: url(https://www.bing.com/th/id/OIP.AdkxGR7Y6HNuKYTc6RETNgHaE7?w=193&h=135&c=8&rs=1&qlt=90&o=6&dpr=1.4&pid=ImgAns&rm=2);
+    background-repeat: no-repeat;
+    background-size : 100%;
+    
+    font-family: 'Nunito', sans-serif;
+}
+
+button {
+  background: none;
+  border: 1px solid black;
+  border-radius: 6px;
+  
+  
+  padding: 5px;
+  margin: 0;
+  transition: 0.5s;
+}
+
+button:hover {
+  background : #9494b8;
+  border: 1px solid #9494b8;
+}
+
+.fun {
+    /* CSS generated from https://uigradients.com */
+    background: #fc4a1a;  /* fallback for old browsers */
+    background: -webkit-linear-gradient(to left, #f7b733, #fc4a1a);  /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to left, #f7b733, #fc4a1a); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
